@@ -42,5 +42,3 @@ También se puede abrir cada archivo en Apache NetBeans y ejecutar su método `m
 ## Objetivo
 
 Fortalecer la lógica de programación mediante ejercicios de entrada y salida, decisiones, ciclos, contadores y acumuladores.
-
-**Nota:** En el ejercicio 2, el segundo número debe ser distinto de cero. El ejercicio 8 utiliza una contraseña ficticia con fines educativos.
